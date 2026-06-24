@@ -1,0 +1,6 @@
+{
+  "name": "Diesel Consumption Dashboard",
+  "description": "Real-time dashboard for fetching and visualizing heavy machinery diesel consumption and equipment readings from Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
